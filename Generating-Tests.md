@@ -6,6 +6,8 @@ The `gen` command will generate data that you can use with the `run` command.
 
 Where `[config]` is the name of the config file, located in the `config/` directory.
 
+The test data is saved to the `data/` directory with the name specified in its configuration.
+
 ## Configuration
 
 Test configurations are kept in the `config/` directory. There are two examples that explain how to make a config file: `heap-example.txt` and `graph-example.txt`.
