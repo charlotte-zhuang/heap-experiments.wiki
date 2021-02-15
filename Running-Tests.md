@@ -20,7 +20,7 @@ Dijkstra Graph Tests
   3. `bd` Binary heap Dijkstra
   4. `nd` No heap Dijkstra
 
-And `<data>` is the name of the test data file, located in the data/ directory.
+And `<data>` is the name of the test data file, located in the `data/` directory.
 
 ## Dijkstra Graph Tests
 
