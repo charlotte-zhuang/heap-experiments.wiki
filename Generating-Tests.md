@@ -37,7 +37,7 @@ A random weighted, undirected, and connected graph with no self-edges or multi-e
 
 ## Heap
 
-A random sequence of add, extract-minimum, and decrease-key operations .
+A random sequence of add, extract-minimum, and decrease-key operations.
 
 - Operations are randomly chosen by weight. The chance that an operation is chosen is (weight) / (sum of weights).
 - If the heap becomes empty, an add operation will be forced.
