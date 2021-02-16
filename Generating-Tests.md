@@ -62,12 +62,13 @@ There are a few config files included already.
 
 ### Included graph configs
 
-In decreasing order of number of edges. `dense` and `complete` use smaller graphs so that they don't take too long.
+In decreasing order of density. `dense` and `complete` use smaller graphs so that they don't take too long.
 
 1. `complete`
 2. `dense`
-3. `sparse`
-4. `tree`
+3. `big` (very large and takes several minutes)
+4. `sparse`
+5. `tree`
 
 ### Included heap configs
 
