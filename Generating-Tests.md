@@ -1,4 +1,4 @@
-The `gen` command will generate data that you can use with the `run` command.
+The `gen` command will generate data that you can use with the [run command](Running-Tests).
 
 ## Usage
 
